@@ -1,0 +1,156 @@
+CNC MACHINE ASSISTANT CHATBOT
+============================
+
+Project Documentation
+--------------------
+
+Executive Summary
+----------------
+The CNC Machine Assistant Chatbot is an AI-powered solution designed to provide instant, accurate information about CNC machines to operators and workers. By leveraging Google's Gemini AI model, the chatbot offers a ChatGPT-like experience, making it easy for users to get answers to their CNC-related questions in real-time.
+
+Project Overview
+---------------
+This project implements a web-based chatbot that serves as an intelligent assistant for CNC machine operations. It combines modern web technologies with advanced AI capabilities to create an intuitive and helpful tool for CNC machine operators.
+
+Key Features
+-----------
+1. AI-Powered Responses
+   - Utilizes Google's Gemini AI model
+   - Provides context-aware, intelligent responses
+   - Handles complex CNC-related queries
+
+2. Real-time Interaction
+   - Instant response system
+   - Natural conversation flow
+   - User-friendly interface
+
+3. Comprehensive Knowledge Base
+   - CNC machine basics
+   - Safety procedures
+   - Maintenance guidelines
+   - Operation instructions
+   - Tool information
+   - Material handling
+   - Programming basics
+   - Troubleshooting
+   - Quality control
+   - Machine setup
+
+Technical Implementation
+----------------------
+1. Backend Architecture
+   - Python Flask framework
+   - RESTful API endpoints
+   - Secure API key management
+   - Error handling and logging
+
+2. Frontend Design
+   - Modern, responsive interface
+   - Tailwind CSS for styling
+   - Real-time message updates
+   - Mobile-friendly design
+
+3. AI Integration
+   - Google Gemini API integration
+   - Natural language processing
+   - Context maintenance
+   - Response optimization
+
+System Requirements
+-----------------
+1. Software Requirements
+   - Python 3.7 or higher
+   - pip package manager
+   - Modern web browser
+
+2. API Requirements
+   - Google Gemini API key
+   - Internet connection
+
+Installation Guide
+----------------
+1. Environment Setup
+   a. Install Python 3.7+
+   b. Create virtual environment
+   c. Install dependencies
+
+2. Configuration
+   a. Create .env file
+   b. Add API key
+   c. Configure settings
+
+3. Running the Application
+   a. Start Flask server
+   b. Access web interface
+   c. Begin using chatbot
+
+Security Measures
+---------------
+1. API Key Protection
+   - Environment variable storage
+   - Secure key management
+   - No hardcoded credentials
+
+2. Data Security
+   - No sensitive data storage
+   - Secure communication
+   - HTTPS recommendation
+
+Future Enhancements
+-----------------
+1. Planned Features
+   - User authentication
+   - Chat history storage
+   - Multi-language support
+   - Image recognition
+   - Voice capabilities
+
+2. Technical Improvements
+   - Performance optimization
+   - Enhanced error handling
+   - Extended API integration
+
+Usage Guidelines
+--------------
+1. Basic Usage
+   - Type questions in chat interface
+   - Press Enter or click Send
+   - Read AI-generated responses
+
+2. Best Practices
+   - Clear, specific questions
+   - Proper error reporting
+   - Regular updates
+
+Maintenance
+----------
+1. Regular Updates
+   - Dependency updates
+   - Security patches
+   - Feature enhancements
+
+2. Monitoring
+   - Performance tracking
+   - Error logging
+   - Usage analytics
+
+Conclusion
+---------
+The CNC Machine Assistant Chatbot represents a significant advancement in providing accessible, intelligent assistance for CNC machine operations. By combining modern web technologies with advanced AI capabilities, it offers a powerful tool for improving efficiency and knowledge sharing in CNC machine operations.
+
+Appendix
+--------
+1. Technical Stack
+   - Backend: Python, Flask
+   - Frontend: HTML, JavaScript, Tailwind CSS
+   - AI: Google Gemini API
+   - Environment: Python-dotenv
+
+2. Project Structure
+   cnc-chatbot/
+   ├── app.py              # Main Flask application
+   ├── requirements.txt    # Python dependencies
+   ├── .env               # Environment variables
+   ├── templates/         # HTML templates
+   │   └── index.html     # Chat interface
+   └── README.md          # Documentation 
